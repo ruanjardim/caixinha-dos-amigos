@@ -23,6 +23,7 @@ const nextConfig: NextConfig = {
   // Pacotes nativos/servidor que não devem ser empacotados.
   serverExternalPackages: ["@node-rs/argon2", "pg", "@react-pdf/renderer", "exceljs"],
   experimental: {
+    agentUpgrade: "security",
     // Comprovantes de até 5 MB enviados por Server Actions.
     serverActions: { bodySizeLimit: "6mb" },
   },
